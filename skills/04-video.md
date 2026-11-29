@@ -44,3 +44,10 @@
 | `video-downloader` | Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various quality settings (best, 1080p, 720p, 480p, 360p), mul… | Backup |
 | `video-optimization` | When the user wants to optimize videos for Google Search, video sitemap, VideoObject schema, or video SEO on websites. Also use when the user mentions "video SEO," "video sitemap," "VideoObject," "video thumbnail," "v… | Backup |
 - **flow-trend-ads** (mine, private) - hooky Malayalam trend ads + Google Flow prompts (Omni Flash / Veo); Sheru Bhai style built in. Zip for Claude Desktop: C:\Users\gazni\Downloads\flow-trend-ads.zip
+
+## Added 29 Nov 2026 (film mastery 2 report)
+Installed globally with `npx skills add <repo>@<skill> -g -y -a claude-code`:
+- `calesthio/generative-media-skills` -> cinematic-shot-direction, editing-montage, performance-direction,
+  color-grading-finishing, sound-design-foley (claims labelled fact/convention/heuristic; may suggest moves our
+  taste rules ban - shake, whip pan, slams - so filter through the taste rules).
+- `smixs/visual-skills` -> video (AI-video prompt skill, Seedance 2.5 aware; CC-BY-4.0, credit if copying text).
