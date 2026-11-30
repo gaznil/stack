@@ -24,6 +24,7 @@ own licence, or no licence = all rights reserved): learn ideas only, never copy 
 | Edit my own short-form footage, clone a ref reel's style | mrpaidsocial-video-editor-agent 👀, motion-video-skill ✅ |
 | Quick faceless shorts from stock / AI images (not drawn in code) | YumCut 👀, purffle-shorts ✅, content-factory ✅ |
 | Glass, refraction, smooth vector shading, SVG tools | see "Drawing and look tools" below |
+| Photo-real 3D world / cinematic film made fully in code (needs NVIDIA GPU) | golden-line ✅ + its skill world-taste ✅ (StarKnightt; added 30 Nov 2026, notes: finds repo, golden-line.md) |
 
 ## 1. Style libraries (many looks in one place)
 
