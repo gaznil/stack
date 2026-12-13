@@ -84,6 +84,8 @@ places real recorded SFX on exact frames; its 78 CC0 UI sounds are set up, no ow
 
 ## 3D stack
 
+**Cloud GPU (optional, added 13 Dec 2026):** no GPU on the PC; while a Google AI Pro plan is active, Colab GPUs (200 compute units/month) via the official Colab CLI (`uv tool install google-colab-cli`) and the Antigravity plugin (`agy plugin install https://github.com/googlecolab/google-colab-cli`). Use for Blender Cycles renders, cut-outs, upscales. Check the balance before every job.
+
 Blender (desktop app) + `blender-*` skills and the Blender connector inside the `blender-mcp` skill. Shrink GLB
 files for the web: `gltf-transform optimize in.glb out.glb --compress draco --texture-compress webp` (installed globally).
 

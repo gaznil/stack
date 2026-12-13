@@ -4,6 +4,8 @@ Snapshot: 21 Nov 2026 (stars and licences checked that day). Purpose: when I nee
 If a row fits, use it (install the skill, or read its STYLE/rules) instead of researching again. Research again only when
 nothing here fits, or the row is older than ~3 months (this space moves fast).
 
+**Heavy renders (13 Dec 2026):** no GPU on the PC; an optional cloud GPU (Colab) exists while the AI Pro plan lasts - see C:\Projects\prompt-guy\knowledge\gpu-colab.md (balance check first).
+
 Licence key: ✅ MIT / Apache = may learn from and reuse with credit, also in paid work. 👀 = read-only (non-commercial,
 own licence, or no licence = all rights reserved): learn ideas only, never copy code or wording.
 
